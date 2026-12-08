@@ -1,0 +1,4 @@
+﻿- insert:
+    - id: external-agent-dispatch
+      name: 'dsh-agent-dispatch'
+      config: {}

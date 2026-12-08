@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "外部 Agent 派单",
+    "description": "注册 external-agent-dispatch skill，并自动把实质性任务派给 Trae、WorkBuddy 或豆包。可选模型：Kuka-T、Hy4 flash、DeepSeek-V4.1-Flash、MiniMax-M4。输入框面板提供外包总开关、三个 agent 开关，以及免费档 / DeepSeek-V4.1-Flash / MiniMax-M4 三个可多选的模型档位；模型在勾选档位内按难度自动选择。"
+  }
+}

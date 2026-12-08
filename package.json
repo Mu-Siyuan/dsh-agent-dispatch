@@ -1,0 +1,65 @@
+{
+    "name":  "dsh-agent-dispatch",
+    "version":  "1.4.0",
+    "description":  "DeepSeek Harness plugin: automatically dispatch substantive tasks to Trae, WorkBuddy, or Doubao using Kuka-T, Hy4 flash, DeepSeek-V4.1-Flash, or MiniMax-M4; three model-tier switches, per-agent switches, task decomposition, and plan-first supervision.",
+    "type":  "module",
+    "license":  "MIT",
+    "author":  "dsh-agent-dispatch contributors",
+    "keywords":  [
+                     "dsh",
+                     "deepseek-harness",
+                     "deepseek",
+                     "plugin",
+                     "agent",
+                     "dispatch",
+                     "trae",
+                     "workbuddy",
+                     "doubao",
+                     "minimax-m4",
+                     "ui-automation"
+                 ],
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/Mu-Siyuan/dsh-agent-dispatch.git"
+                   },
+    "homepage":  "https://github.com/Mu-Siyuan/dsh-agent-dispatch",
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "exports":  {
+                    ".":  "./index.js",
+                    "./client":  "./client.js",
+                    "./locale/*.json":  "./locale/*.json",
+                    "./icon":  "./icon.svg",
+                    "./package.json":  "./package.json"
+                },
+    "files":  [
+                  "index.js",
+                  "client.js",
+                  "cordis.patch.yml",
+                  "locale/*.json",
+                  "icon.svg",
+                  "README.md",
+                  "LICENSE",
+                  "skills"
+              ],
+    "publishConfig":  {
+                          "access":  "public"
+                      },
+    "dependencies":  {
+                         "@deepseek-ai/schemastery":  "~3.19.0"
+                     },
+    "dsh":  {
+                "bundle":  {
+                               "patch":  "./cordis.patch.yml"
+                           },
+                "client":  {
+                               "platform":  "web",
+                               "immediately":  true,
+                               "inject":  [
+                                              "@deepseek-ai/dsh-client-ui-conversation",
+                                              "@deepseek-ai/dsh-client-ui-settings"
+                                          ]
+                           }
+            }
+}
